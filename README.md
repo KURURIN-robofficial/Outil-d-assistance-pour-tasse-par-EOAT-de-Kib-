@@ -3,7 +3,7 @@
 
 以下は、sourceの詳細な動作フローから、作成した資料をAIによって成型したものである。
 
-# `infocodesample.cpp` の動作解析
+# `forATMega328p_mpu_v1.cpp` の動作解析
 
 ## 概要
 

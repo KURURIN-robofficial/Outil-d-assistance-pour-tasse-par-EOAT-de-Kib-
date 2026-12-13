@@ -1,0 +1,227 @@
+Kururin Educational and Commercial Software License
+
+Version 1.1
+
+Copyright (c) 2026 kururin-iityan
+
+Preamble
+
+This License is intended to protect the freedom to use, modify, redistribute, and incorporate software while preserving the rights of the original copyright holder and ensuring transparency regarding modifications and redistribution.
+
+This License is independently drafted with reference to the structure and principles of the GNU Lesser General Public License version 2.1 (LGPL-2.1).
+
+This License is not the GNU Lesser General Public License and is not an official GNU or Free Software Foundation license.
+
+0. Definitions
+
+For the purposes of this License:
+
+1. "Original Work" means the software originally distributed under this License.
+2. "Original Copyright Holder" means the person or entity holding the original copyright in the Original Work.
+3. "Licensee" means any person or entity exercising rights under this License.
+4. "Covered Code" means the portions of the Original Work and any modifications derived from those portions.
+5. "Additional Code" means independently created code added by a Licensee that is not derived from the Covered Code.
+6. "Modified Work" means a work containing modifications to the Original Work.
+7. "Source Code" means the preferred form of the software for making modifications.
+8. "Binary" means compiled or otherwise transformed executable or machine-readable software.
+9. "AI System" means any system employing artificial intelligence, machine learning, generative AI, or similar technologies.
+10. "Redistribution" means making the software or any portion thereof available to another person or entity.
+11. "Reasonable Circumstances" means circumstances that objectively justify the inability to disclose Source Code, including legal, contractual, confidentiality, or third-party restrictions.
+
+1. Grant of License
+
+Subject to the terms and conditions of this License, permission is hereby granted, free of charge, to any person obtaining a copy of the Software, to:
+
+a) Use the Software.  
+b) Copy the Software.  
+c) Modify the Software.  
+d) Create derivative works.  
+e) Redistribute the Software in Source Code or Binary form.  
+f) Incorporate the Covered Code into other software.  
+g) Use the Software for educational, research, and personal purposes.  
+h) Use the Software for commercial purposes, subject to Section 2.
+
+2. Commercial Use
+
+1. Commercial use of the Software is permitted.
+2. Commercial use includes, but is not limited to, incorporation into commercial products, distribution for payment, and provision of paid services.
+3. Certain forms of partial or specific commercial use may require separate arrangements with the Original Copyright Holder.
+4. Where separate arrangements are required, the Licensee must contact the Original Copyright Holder or the official distribution source.
+
+3. Incorporation into Other Software
+
+1. Incorporation of Covered Code into other software is permitted.
+2. The license governing the entire software incorporating the Covered Code is not specified by this License.
+3. The Covered Code incorporated into other software must remain subject to this License.
+4. Additional Code independently created by the Licensee is not subject to this License.
+5. Covered Code and Additional Code must be distinguishable to the extent reasonably practicable.
+6. The Original Copyright Holder of the Covered Code must be clearly identified.
+7. No additional restrictions may be imposed on the Covered Code that conflict with the rights granted under this License.
+
+4. Modification
+
+1. Modification of the Software is permitted.
+2. Any modification must be clearly identified.
+3. A modification description file must accompany every publicly distributed Modified Work.
+4. The modification description file must include, at minimum:
+
+   a) The modified portions.  
+   b) A description of the modifications.  
+   c) The date of modification.  
+   d) The identity of the modifier, where applicable.  
+   e) Instructions for using the modified Software.
+
+5. The Covered Code within a Modified Work remains subject to this License.
+6. Additional Code remains outside the scope of this License.
+7. The Original Copyright Holder must not be misrepresented.
+
+5. Source Code and Binary Distribution
+
+1. When distributing or publicly releasing Covered Code, the Licensee must make the corresponding Source Code available.
+2. Where Source Code can reasonably be disclosed, it must be disclosed.
+3. An exception may be made where Reasonable Circumstances prevent the disclosure of Source Code.
+4. In such cases, the corresponding Binary portions of the Covered Code must be made publicly available.
+5. The reason for withholding Source Code must be documented in the modification description file.
+6. Copyright notices and license notices must be preserved even when only Binary portions are distributed.
+
+5.1 Notification of Non-Disclosure
+
+1. Where Source Code cannot be disclosed due to trade secrets, contractual restrictions, or other third-party obligations, the Licensee must notify the original distribution source.
+2. Notification must be made to one of the following official distribution sources:
+
+   - KURURIN-robofficial
+   - kururin-ittyan
+   - kururin.off.robot@gmail.com
+   - s24088@tokyo.kosen-ac.jp
+
+3. The notification must describe the reason for non-disclosure and identify the affected portions.
+4. Such notification is intended to inform the Original Copyright Holder or distribution source and does not, by itself, constitute a request for permission.
+
+6. Redistribution
+
+1. Redistribution of Covered Code in Source Code or Binary form is permitted.
+2. A copy of this License or information sufficient to obtain it must accompany redistribution.
+3. Copyright notices and identification of the Original Copyright Holder must be preserved.
+4. Modified Works must include the modification description file.
+5. Instructions for using the modified Software must be included.
+6. No additional restrictions may be imposed on the rights granted to recipients under this License.
+
+7. Restrictions on AI Systems
+
+The use of the Software and Covered Code by AI Systems is strictly prohibited.
+
+The following activities are prohibited:
+
+a) Training AI models using the Software or Covered Code.  
+b) Additional training or fine-tuning.  
+c) Inclusion in AI training datasets.  
+d) Inputting Source Code into AI Systems.  
+e) Uploading files containing Covered Code to AI Systems.  
+f) AI-based analysis of the Covered Code.  
+g) AI-generated explanations, summaries, or evaluations of the Covered Code.  
+h) AI-based code reviews.  
+i) AI-generated code based on the Covered Code.  
+j) AI-based modification, correction, or optimization.  
+k) AI-based refactoring.  
+l) Any other processing of the Covered Code by AI Systems.
+
+These restrictions apply regardless of whether the purpose is training, analysis, development, or any other activity.
+
+The Licensee must not provide, transmit, or input the Covered Code into any AI System.
+
+8. Copyright and Intellectual Property
+
+1. Copyright in the Original Work remains with the Original Copyright Holder.
+2. Copyright in Additional Code remains with its respective author.
+3. Copyright arising from modifications shall be determined in accordance with applicable law.
+4. This License does not transfer ownership of copyright.
+5. Copyright notices and identification of the Original Copyright Holder must be preserved.
+6. No trademark rights or other intellectual property rights are granted unless expressly stated.
+
+9. Prohibited Acts
+
+The following acts are prohibited:
+
+a) Removing copyright notices.  
+b) Misrepresenting the Original Copyright Holder.  
+c) Concealing modifications.  
+d) Redistributing the Covered Code in violation of this License.  
+e) Violating the AI restrictions in Section 7.  
+f) Unreasonably circumventing Source Code disclosure obligations.  
+g) Imposing restrictions inconsistent with this License on the Covered Code.
+
+10. Termination
+
+1. Any violation of this License may result in termination of the permissions granted herein, subject to applicable law.
+2. Where a violation is capable of correction, the Original Copyright Holder may provide a reasonable opportunity to remedy the violation.
+3. Following termination, further use and redistribution must comply with applicable law and the terms of this License.
+4. The rights of third parties who have lawfully received and complied with this License shall not automatically terminate due to another Licensee's violation.
+
+11. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+12. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the Original Copyright Holder and distributors shall not be liable for any damages arising from the use or inability to use the Software.
+
+Nothing in this Section shall exclude or limit liability where such exclusion or limitation is prohibited by applicable law.
+
+13. Applicable Law and Legal Restrictions
+
+1. This License shall be governed by and interpreted in accordance with the laws of Japan.
+2. The laws of Japan shall serve as the primary legal basis for interpreting this License.
+3. Where mandatory laws or regulations of another country or region apply and render any provision of this License invalid, unlawful, or unenforceable, the relevant provision shall be governed by those applicable laws or regulations to the extent required.
+4. Any provision that cannot legally be enforced shall be adjusted or excluded only to the minimum extent necessary.
+5. The remaining provisions shall continue to apply to the fullest extent permitted by law.
+6. Where a Licensee determines that any provision cannot be applied due to the laws of a particular country or region, the Licensee must notify the Original Copyright Holder or official distribution source.
+7. Such notification must include:
+
+   a) The country or region concerned.  
+   b) The name of the applicable law or regulation.  
+   c) The relevant statutory provision, where identifiable.  
+   d) The specific provision of this License affected.  
+   e) The legal grounds and explanation for the incompatibility.  
+   f) Supporting legal documents or references, where available.
+
+8. Notification must be made as soon as reasonably practicable, insofar as permitted by applicable law.
+9. Nothing in this Section requires a Licensee to violate applicable law.
+
+14. Severability
+
+If any provision of this License is held invalid, unlawful, or unenforceable, that provision shall be modified or excluded only to the minimum extent necessary.
+
+The remaining provisions shall remain in effect to the extent permitted by applicable law.
+
+15. Additional Permissions
+
+The Original Copyright Holder may grant additional permissions separately in writing.
+
+Such permissions shall apply only to the extent expressly specified.
+
+16. License Updates
+
+1. The Original Copyright Holder may publish revised versions of this License.
+2. A revised version shall not automatically alter the terms applicable to copies already distributed under an earlier version.
+3. Each version shall be identified by its version number.
+
+17. Jurisdiction
+
+Any dispute arising from or relating to this License shall be subject to the jurisdiction of the competent courts of Japan.
+
+The specific court of exclusive jurisdiction shall be determined in accordance with applicable Japanese law and any valid agreement between the parties.
+
+18. Contact and Notifications
+
+Notifications, inquiries, and requests for additional permissions under this License shall be directed to the official distribution sources:
+
+   - KURURIN-robofficial
+   - kururin-ittyan
+   - kururin.off.robot@gmail.com
+   - s24088@tokyo.kosen-ac.jp
+
+---
+
+END OF LICENSE
